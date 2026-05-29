@@ -623,7 +623,7 @@ input, textarea, select { font-family: inherit; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; }
 .footer-brand { display: flex; flex-direction: column; gap: 16px; }
 .footer-logo { display: flex; align-items: center; gap: 12px; }
-.footer-logo img { height: 36px; width: auto; filter: brightness(10); }
+.footer-logo img { height: 80px; width: auto; filter: brightness(10); image-rendering: high-quality; }
 .logo-fallback-sm {
   font-family: 'Playfair Display', serif; font-weight: 900; font-size: 1.2rem;
   color: var(--gold);
