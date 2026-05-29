@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,480 +8,576 @@
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 </head>
+
 <body>
 
-<!-- ═══════════════════════════════ NAVIGATION ═══════════════════════════════ -->
-<header class="nav-header" id="navbar">
-  <div class="nav-container">
-    <a href="#" class="nav-logo">
-      <img src="./website logo.png" alt="TCP Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
-      <div class="logo-fallback" style="display:none">
-        <span class="logo-circle">TPC</span>
-      </div>
-      <div class="logo-text">
-        <span class="logo-name">Tunisia Policy Circle</span>
-        <span class="logo-tagline">Informing minds · Connecting leaders</span>
-      </div>
-    </a>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
-      <a href="#media" class="nav-link" data-i18n="nav_media">Media & Events</a>
-      <a href="#mentors" class="nav-link" data-i18n="nav_mentors">Mentorship</a>
-      <a href="#blog" class="nav-link" data-i18n="nav_blog">Blog</a>
-      <a href="#sponsors" class="nav-link" data-i18n="nav_sponsors">Partners</a>
-
-      <div class="lang-selector">
-        <button class="lang-btn" id="langBtn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-          <span id="currentLang">EN</span>
-          <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div class="lang-dropdown" id="langDropdown">
-          <button class="lang-option active" data-lang="en">🇬🇧 English</button>
-          <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-          <button class="lang-option" data-lang="ar">🇹🇳 العربية</button>
+  <!-- ═══════════════════════════════ NAVIGATION ═══════════════════════════════ -->
+  <header class="nav-header" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="./website logo.png" alt="TCP Logo" class="logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" />
+        <div class="logo-fallback" style="display:none">
+          <span class="logo-circle">TPC</span>
         </div>
-      </div>
-    </nav>
-
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-<section class="hero" id="hero">
-  <div class="hero-bg">
-    <div class="hero-orb hero-orb-1"></div>
-    <div class="hero-orb hero-orb-2"></div>
-    <div class="hero-orb hero-orb-3"></div>
-    <div class="hero-grid"></div>
-  </div>
-  <div class="container hero-container">
-    <div class="hero-grid-layout">
-      <div class="hero-content">
-        <div class="hero-badge" data-i18n="hero_badge">
-          <span class="badge-dot"></span>
-          Tunisia's Policy Voice
+        <div class="logo-text">
+          <span class="logo-name">Tunisia Policy Circle</span>
+          <span class="logo-tagline">Informing minds · Connecting leaders</span>
         </div>
-        <h1 class="hero-title">
-          <span class="hero-title-line" data-i18n="hero_line1">Every voice</span>
-          <span class="hero-title-line hero-title-accent" data-i18n="hero_line2">shapes our future.</span>
-        </h1>
-        <p class="hero-subtitle" data-i18n="hero_subtitle">
-          Empowering women leaders across Tunisia and Africa through evidence-based policy,
-          mentorship, and community-driven change.
-        </p>
-        <div class="hero-actions">
-          <a href="#about" class="btn btn-primary" data-i18n="hero_learn">
-            <span>Learn More</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="#contact" class="btn btn-outline" data-i18n="hero_contact">Contact Us</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-number">200+</span>
-            <span class="stat-label" data-i18n="stat_members">Members</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">50+</span>
-            <span class="stat-label" data-i18n="stat_events">Events</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-number">15+</span>
-            <span class="stat-label" data-i18n="stat_mentors">Mentors</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link" data-i18n="nav_about">About Us</a>
+        <a href="#media" class="nav-link" data-i18n="nav_media">Media & Events</a>
+        <a href="#mentors" class="nav-link" data-i18n="nav_mentors">Mentorship</a>
+        <a href="#blog" class="nav-link" data-i18n="nav_blog">Blog</a>
+        <a href="#sponsors" class="nav-link" data-i18n="nav_sponsors">Partners</a>
+
+        <div class="lang-selector">
+          <button class="lang-btn" id="langBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="2" y1="12" x2="22" y2="12" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span id="currentLang">EN</span>
+            <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <button class="lang-option active" data-lang="en">🇬🇧 English</button>
+            <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+            <button class="lang-option" data-lang="ar">🇹🇳 العربية</button>
           </div>
         </div>
-      </div>
-      
-      <div class="hero-visual">
-        <div class="hero-logo-wrapper">
-          <div class="hero-logo-glow"></div>
-          <div class="hero-logo-rings">
-            <div class="ring ring-1"></div>
-            <div class="ring ring-2"></div>
-            <div class="ring ring-3"></div>
-          </div>
-          <div class="hero-logo-glass">
-            <img src="./website logo.png" alt="Tunisia Policy Circle Logo" class="hero-main-logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'logo-fallback-xl\'>TPC</div>'" />
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="hero-scroll-cue">
-    <div class="scroll-line"></div>
-    <span data-i18n="scroll_down">Scroll</span>
-  </div>
-</section>
+      </nav>
 
-<!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
-<section class="about-section section" id="about">
-  <div class="container">
-    <div class="about-grid">
-      <div class="about-visual">
-        <div class="about-card-accent"></div>
-        <div class="about-image-stack">
-          <div class="about-img-main">
-            <img src="./img for media content/a1/cover.JPG" alt="Tunisia Policy Circle event" loading="lazy" />
-          </div>
-          <div class="about-img-secondary">
-            <img src="./img for media content/a7/cover.jpeg" alt="TCP community" loading="lazy" />
-          </div>
-        </div>
-        <div class="about-badge-float">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          <span>Est. in Tunis</span>
-        </div>
-      </div>
-
-      <div class="about-content">
-        <div class="section-label" data-i18n="about_label">About Us</div>
-        <h2 class="section-title" data-i18n="about_title">Tunisia Policy Circle</h2>
-        <p class="about-lead" data-i18n="about_lead">
-          We are the first international representation of the American NGO <strong>The Policy Circle</strong>, established in Tunisia and across Africa.
-        </p>
-        <p class="about-body" data-i18n="about_body">
-          This initiative brings together women leaders committed to finding solutions for their communities — grounded in policies that encourage creativity and initiative. Our primary goal is to promote the role of women in socio-economic life.
-        </p>
-        <div class="about-pillars">
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <span data-i18n="pillar_1">Women's Leadership Promotion</span>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            </div>
-            <span data-i18n="pillar_2">Education & Awareness</span>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <span data-i18n="pillar_3">Network & Opportunities</span>
-          </div>
-          <div class="pillar">
-            <div class="pillar-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            </div>
-            <span data-i18n="pillar_4">Advocacy for Inclusion</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════ SPONSORS ═══════════════════════════════ -->
-<section class="sponsors-section section" id="sponsors">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label" data-i18n="sponsors_label">Our Partners</div>
-      <h2 class="section-title" data-i18n="sponsors_title">Trusted By</h2>
-    </div>
-    <div class="sponsors-track-wrap">
-      <div class="sponsors-track" id="sponsorsTrack">
-        <div class="sponsor-logo"><img src="./sponsors section/policy_circle.png" alt="The Policy Circle" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/ardes.png" alt="ARDES" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/cddrl.png" alt="CDDRL" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/economiste.png" alt="L'Économiste" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/lemanager.png" alt="Le Manager" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/tunivision.png" alt="Tunivision" loading="lazy"/></div>
-        <!-- Duplicate for infinite scroll -->
-        <div class="sponsor-logo"><img src="./sponsors section/policy_circle.png" alt="The Policy Circle" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/ardes.png" alt="ARDES" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/cddrl.png" alt="CDDRL" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/economiste.png" alt="L'Économiste" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/lemanager.png" alt="Le Manager" loading="lazy"/></div>
-        <div class="sponsor-logo"><img src="./sponsors section/tunivision.png" alt="Tunivision" loading="lazy"/></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════ MEDIA & EVENTS ═══════════════════════════════ -->
-<section class="media-section section" id="media">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label" data-i18n="media_label">Media & Events</div>
-      <h2 class="section-title" data-i18n="media_title">Our Story in Pictures</h2>
-      <p class="section-subtitle" data-i18n="media_subtitle">Explore conferences, workshops, and community events that define who we are.</p>
-    </div>
-
-    <div class="media-controls">
-      <div class="search-bar">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="mediaSearch" placeholder="Search events..." data-i18n-placeholder="search_events" />
-      </div>
-      <div class="filter-pills" id="mediaFilters">
-        <button class="pill active" data-filter="all" data-i18n="filter_all">All</button>
-        <button class="pill" data-filter="conference" data-i18n="filter_conf">Conference</button>
-        <button class="pill" data-filter="workshop" data-i18n="filter_ws">Workshop</button>
-        <button class="pill" data-filter="hackathon" data-i18n="filter_hack">Hackathon</button>
-        <button class="pill" data-filter="community" data-i18n="filter_comm">Community</button>
-      </div>
-    </div>
-
-    <div class="albums-grid" id="albumsGrid">
-      <!-- Rendered by JS -->
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════ MENTORS ═══════════════════════════════ -->
-<section class="mentors-section section" id="mentors">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label" data-i18n="mentors_label">Mentorship Program</div>
-      <h2 class="section-title" data-i18n="mentors_title">Meet Our Mentors</h2>
-      <p class="section-subtitle" data-i18n="mentors_subtitle">Discover experienced national and international mentors creating academic and professional impact.</p>
-    </div>
-
-    <div class="mentors-controls">
-      <div class="search-bar">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input type="text" id="mentorSearch" placeholder="Search by name or field..." />
-      </div>
-      <div class="filter-pills" id="mentorFilters">
-        <button class="pill active" data-domain="all">All Fields</button>
-        <button class="pill" data-domain="finance">Finance</button>
-        <button class="pill" data-domain="economics">Economics</button>
-        <button class="pill" data-domain="policy">Policy</button>
-        <button class="pill" data-domain="law">Law</button>
-      </div>
-      <button class="btn btn-primary apply-btn" id="openApplyBtn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        <span data-i18n="apply_btn">Apply as Mentor</span>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
       </button>
     </div>
+  </header>
+  <div class="nav-backdrop" id="navBackdrop"></div>
 
-    <div class="mentors-grid" id="mentorsGrid">
-      <!-- Rendered by JS -->
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
     </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════ BLOG ═══════════════════════════════ -->
-<section class="blog-section section" id="blog">
-  <div class="container">
-    <div class="section-header">
-      <div class="section-label" data-i18n="blog_label">Our Blog</div>
-      <h2 class="section-title" data-i18n="blog_title">Insights & Analysis</h2>
-      <p class="section-subtitle" data-i18n="blog_subtitle">Policy perspectives, research insights, and community stories — coming soon.</p>
-    </div>
-    <div class="blog-grid">
-      <!-- 1. Google Form (Featured) -->
-      <a href="https://forms.gle/4ymreQVdKXUt6GQn6" target="_blank" rel="noopener" class="blog-card blog-card--featured" style="text-decoration:none">
-        <div class="blog-card-img">
-          <div class="blog-empty-placeholder" style="background: linear-gradient(135deg, var(--navy-mid), var(--navy)); color: var(--gold);">
-            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    <div class="container hero-container">
+      <div class="hero-grid-layout">
+        <div class="hero-content">
+          <div class="hero-badge" data-i18n="hero_badge">
+            <span class="badge-dot"></span>
+            Tunisia's Policy Voice
+          </div>
+          <h1 class="hero-title">
+            <span class="hero-title-line" data-i18n="hero_line1">Every voice</span>
+            <span class="hero-title-line hero-title-accent" data-i18n="hero_line2">shapes our future.</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Empowering women leaders across Tunisia and Africa through evidence-based policy,
+            mentorship, and community-driven change.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary" data-i18n="hero_learn">
+              <span>Learn More</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline" data-i18n="hero_contact">Contact Us</a>
           </div>
         </div>
-        <div class="blog-card-body">
-          <span class="blog-tag">Community Activity</span>
-          <h3 class="blog-card-title">Satisfaction de votre vie (Well-being)</h3>
-          <p class="blog-card-excerpt">Participez à notre activité d'évaluation du bien-être. Remplissez notre formulaire pour contribuer à nos initiatives communautaires et sociétales.</p>
-        </div>
-      </a>
 
-      <!-- 2. Managers.tn Article -->
-      <a href="https://managers.tn/2023/11/29/impact-nights-tunisie-reflexions-sur-lia-pour-un-changement-societal-ethique-et-entrepreneurial/" target="_blank" rel="noopener" class="blog-card" style="text-decoration:none">
-        <div class="blog-card-img">
-          <img src="./sponsors section/lemanager.png" alt="Le Manager" style="width:100%;height:100%;object-fit:contain;padding:32px;background:#fff;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-          <div class="blog-empty-placeholder" style="display:none">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        <div class="hero-visual">
+          <div class="hero-logo-wrapper">
+            <div class="hero-logo-glow"></div>
+            <div class="hero-logo-rings">
+              <div class="ring ring-1"></div>
+              <div class="ring ring-2"></div>
+              <div class="ring ring-3"></div>
+            </div>
+            <div class="hero-logo-glass">
+              <img src="./website logo.png" alt="Tunisia Policy Circle Logo" class="hero-main-logo"
+                onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'logo-fallback-xl\'>TPC</div>'" />
+            </div>
           </div>
         </div>
-        <div class="blog-card-body">
-          <span class="blog-tag">Press Article</span>
-          <h3 class="blog-card-title">Impact Nights Tunisie</h3>
-          <p class="blog-card-excerpt">Réflexions sur l’IA pour un changement sociétal, éthique et entrepreneurial.</p>
-          <div class="blog-card-meta"><span>Managers.tn</span><span>Nov 2023</span></div>
-        </div>
-      </a>
-
-      <!-- 3. LinkedIn Post -->
-      <a href="https://www.linkedin.com/posts/sarah-morsi-7138963_tunisia-impactnights-impactnights-activity-7138100923301539840-WYkF/" target="_blank" rel="noopener" class="blog-card" style="text-decoration:none">
-        <div class="blog-card-img">
-          <img src="linkedin-post.jpg" alt="Tunisia Impact Nights" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-          <div class="blog-empty-placeholder" style="display:none">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </div>
-        </div>
-        <div class="blog-card-body">
-          <span class="blog-tag">LinkedIn</span>
-          <h3 class="blog-card-title">Tunisia Impact Nights</h3>
-          <p class="blog-card-excerpt">A look back at the incredible discussions and networking at the Tunisia Impact Nights activity, exploring future pathways for growth.</p>
-        </div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
-<footer class="footer" id="contact">
-  <div class="footer-top">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <div class="footer-logo">
-          <img src="./website logo.png" alt="TCP" onerror="this.style.display='none'" />
-          <div class="logo-fallback-sm">TPC</div>
-        </div>
-        <p class="footer-tagline">Informing minds · Connecting leaders · Building futures</p>
-        <div class="footer-socials">
-          <a href="https://www.facebook.com/profile.php?id=100067911227870" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-col-title" data-i18n="footer_nav">Navigation</h4>
-        <ul>
-          <li><a href="#about" data-i18n="nav_about">About Us</a></li>
-          <li><a href="#media" data-i18n="nav_media">Media & Events</a></li>
-          <li><a href="#mentors" data-i18n="nav_mentors">Mentorship</a></li>
-          <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-col-title" data-i18n="footer_contact">Contact</h4>
-        <ul class="footer-contact-list">
-          <li>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <a href="mailto:tunisiapolicycircle@gmail.com">tunisiapolicycircle@gmail.com</a>
-          </li>
-          <li>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <a href="tel:+21699893451">+216 99 893 451</a>
-          </li>
-          <li>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            <span>Tunis, Tunisia</span>
-          </li>
-        </ul>
       </div>
     </div>
-  </div>
-  <div class="footer-bottom">
+    <div class="hero-scroll-cue">
+      <div class="scroll-line"></div>
+      <span data-i18n="scroll_down">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
+  <section class="about-section section" id="about">
     <div class="container">
-      <p>&copy; 2026 Tunisia Policy Circle. All rights reserved. <span style="opacity: 0.6; margin-left: 12px;">Created by <a href="mailto:jawhar.salhi.m2025@ihec.ucar.tn" style="color: var(--gold); text-decoration: none; font-weight: 600;">Jwhr</a></span></p>
-    </div>
-  </div>
-</footer>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-accent"></div>
+          <div class="about-image-stack">
+            <div class="about-img-main">
+              <img src="./img for media content/a1/cover.JPG" alt="Tunisia Policy Circle event" loading="lazy" />
+            </div>
+            <div class="about-img-secondary">
+              <img src="./img for media content/a7/cover.jpeg" alt="TCP community" loading="lazy" />
+            </div>
+          </div>
+          <div class="about-badge-float">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Est. in Tunis</span>
+          </div>
+        </div>
 
-<!-- ═══════════════════════════════ GALLERY LIGHTBOX ═══════════════════════════════ -->
-<div class="modal-overlay" id="galleryModal" role="dialog" aria-modal="true" aria-label="Photo gallery">
-  <div class="gallery-modal">
-    <button class="modal-close" id="galleryClose" aria-label="Close">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-    <div class="gallery-modal-header">
-      <h3 id="galleryTitle">Event Title</h3>
-      <div class="gallery-modal-actions">
-        <a href="#" id="galleryPdfBtn" class="btn btn-outline btn-sm" target="_blank" style="display:none">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-          Download PDF
+        <div class="about-content">
+          <div class="section-label" data-i18n="about_label">About Us</div>
+          <h2 class="section-title" data-i18n="about_title">Tunisia Policy Circle</h2>
+          <p class="about-lead" data-i18n="about_lead">
+            We are the first international representation of the American NGO <strong>The Policy Circle</strong>,
+            established in Tunisia and across Africa.
+          </p>
+          <p class="about-body" data-i18n="about_body">
+            This initiative brings together women leaders committed to finding solutions for their communities —
+            grounded in policies that encourage creativity and initiative. Our primary goal is to promote the role of
+            women in socio-economic life.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <span data-i18n="pillar_1">Women's Leadership Promotion</span>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </div>
+              <span data-i18n="pillar_2">Education & Awareness</span>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <span data-i18n="pillar_3">Network & Opportunities</span>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon
+                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </div>
+              <span data-i18n="pillar_4">Advocacy for Inclusion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SPONSORS ═══════════════════════════════ -->
+  <section class="sponsors-section section" id="sponsors">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="sponsors_label">Our Partners</div>
+        <h2 class="section-title" data-i18n="sponsors_title">Trusted By</h2>
+      </div>
+      <div class="sponsors-track-wrap">
+        <div class="sponsors-track" id="sponsorsTrack">
+          <div class="sponsor-logo"><img src="./sponsors section/policy_circle.png" alt="The Policy Circle"
+              loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/ardes.png" alt="ARDES" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/cddrl.png" alt="CDDRL" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/economiste.png" alt="L'Économiste" loading="lazy" />
+          </div>
+          <div class="sponsor-logo"><img src="./sponsors section/lemanager.png" alt="Le Manager" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/tunivision.png" alt="Tunivision" loading="lazy" />
+          </div>
+          <!-- Duplicate for infinite scroll -->
+          <div class="sponsor-logo"><img src="./sponsors section/policy_circle.png" alt="The Policy Circle"
+              loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/ardes.png" alt="ARDES" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/cddrl.png" alt="CDDRL" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/economiste.png" alt="L'Économiste" loading="lazy" />
+          </div>
+          <div class="sponsor-logo"><img src="./sponsors section/lemanager.png" alt="Le Manager" loading="lazy" /></div>
+          <div class="sponsor-logo"><img src="./sponsors section/tunivision.png" alt="Tunivision" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ MEDIA & EVENTS ═══════════════════════════════ -->
+  <section class="media-section section" id="media">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="media_label">Media & Events</div>
+        <h2 class="section-title" data-i18n="media_title">Our Story in Pictures</h2>
+        <p class="section-subtitle" data-i18n="media_subtitle">Explore conferences, workshops, and community events that
+          define who we are.</p>
+      </div>
+
+      <div class="media-controls">
+        <div class="search-bar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" id="mediaSearch" placeholder="Search events..." data-i18n-placeholder="search_events" />
+        </div>
+        <div class="filter-pills" id="mediaFilters">
+          <button class="pill active" data-filter="all" data-i18n="filter_all">All</button>
+          <button class="pill" data-filter="conference" data-i18n="filter_conf">Conference</button>
+          <button class="pill" data-filter="workshop" data-i18n="filter_ws">Workshop</button>
+          <button class="pill" data-filter="hackathon" data-i18n="filter_hack">Hackathon</button>
+          <button class="pill" data-filter="community" data-i18n="filter_comm">Community</button>
+        </div>
+      </div>
+
+      <div class="albums-grid" id="albumsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ MENTORS ═══════════════════════════════ -->
+  <section class="mentors-section section" id="mentors">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="mentors_label">Mentorship Program</div>
+        <h2 class="section-title" data-i18n="mentors_title">Meet Our Mentors</h2>
+        <p class="section-subtitle" data-i18n="mentors_subtitle">Discover experienced national and international mentors
+          creating academic and professional impact.</p>
+      </div>
+
+      <div class="mentors-controls">
+        <div class="search-bar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" id="mentorSearch" placeholder="Search by name or field..." />
+        </div>
+        <div class="filter-pills" id="mentorFilters">
+          <button class="pill active" data-domain="all">All Fields</button>
+          <button class="pill" data-domain="finance">Finance</button>
+          <button class="pill" data-domain="economics">Economics</button>
+          <button class="pill" data-domain="policy">Policy</button>
+          <button class="pill" data-domain="law">Law</button>
+        </div>
+        <button class="btn btn-primary apply-btn" id="openApplyBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg>
+          <span data-i18n="apply_btn">Apply as Mentor</span>
+        </button>
+      </div>
+
+      <div class="mentors-grid" id="mentorsGrid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ BLOG ═══════════════════════════════ -->
+  <section class="blog-section section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="blog_label">Our Blog</div>
+        <h2 class="section-title" data-i18n="blog_title">Insights & Analysis</h2>
+        <p class="section-subtitle" data-i18n="blog_subtitle">Policy perspectives, research insights, and community
+          stories — coming soon.</p>
+      </div>
+      <div class="blog-grid">
+        <!-- 1. Google Form (Featured) -->
+        <a href="https://forms.gle/4ymreQVdKXUt6GQn6" target="_blank" rel="noopener"
+          class="blog-card blog-card--featured" style="text-decoration:none">
+          <div class="blog-card-img">
+            <div class="blog-empty-placeholder"
+              style="background: linear-gradient(135deg, var(--navy-mid), var(--navy)); color: var(--gold);">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
+                </path>
+              </svg>
+            </div>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Community Activity</span>
+            <h3 class="blog-card-title">Satisfaction de votre vie (Well-being)</h3>
+            <p class="blog-card-excerpt">Participez à notre activité d'évaluation du bien-être. Remplissez notre
+              formulaire pour contribuer à nos initiatives communautaires et sociétales.</p>
+          </div>
+        </a>
+
+        <!-- 2. Managers.tn Article -->
+        <a href="https://managers.tn/2023/11/29/impact-nights-tunisie-reflexions-sur-lia-pour-un-changement-societal-ethique-et-entrepreneurial/"
+          target="_blank" rel="noopener" class="blog-card" style="text-decoration:none">
+          <div class="blog-card-img">
+            <img src="./sponsors section/lemanager.png" alt="Le Manager"
+              style="width:100%;height:100%;object-fit:contain;padding:32px;background:#fff;"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="blog-empty-placeholder" style="display:none">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+            </div>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">Press Article</span>
+            <h3 class="blog-card-title">Impact Nights Tunisie</h3>
+            <p class="blog-card-excerpt">Réflexions sur l’IA pour un changement sociétal, éthique et entrepreneurial.
+            </p>
+            <div class="blog-card-meta"><span>Managers.tn</span><span>Nov 2023</span></div>
+          </div>
+        </a>
+
+        <!-- 3. LinkedIn Post -->
+        <a href="https://www.linkedin.com/posts/sarah-morsi-7138963_tunisia-impactnights-impactnights-activity-7138100923301539840-WYkF/"
+          target="_blank" rel="noopener" class="blog-card" style="text-decoration:none">
+          <div class="blog-card-img">
+            <img src="linkedin-post.jpg" alt="Tunisia Impact Nights" style="width:100%;height:100%;object-fit:cover;"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="blog-empty-placeholder" style="display:none">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-tag">LinkedIn</span>
+            <h3 class="blog-card-title">Tunisia Impact Nights</h3>
+            <p class="blog-card-excerpt">A look back at the incredible discussions and networking at the Tunisia Impact
+              Nights activity, exploring future pathways for growth.</p>
+          </div>
         </a>
       </div>
     </div>
-    <div class="gallery-viewer">
-      <button class="gallery-nav gallery-prev" id="galleryPrev" aria-label="Previous">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <div class="gallery-img-wrap">
-        <img id="galleryImg" src="" alt="Gallery image" />
-      </div>
-      <button class="gallery-nav gallery-next" id="galleryNext" aria-label="Next">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
-    </div>
-    <div class="gallery-counter">
-      <span id="galleryCounter">1 / 9</span>
-    </div>
-    <div class="gallery-thumbs" id="galleryThumbs"></div>
-  </div>
-</div>
+  </section>
 
-<!-- ═══════════════════════════════ APPLY MODAL ═══════════════════════════════ -->
-<div class="modal-overlay" id="applyModal" role="dialog" aria-modal="true" aria-label="Application form">
-  <div class="apply-modal">
-    <button class="modal-close" id="applyClose" aria-label="Close">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-    <div class="apply-modal-header">
-      <div class="apply-icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      </div>
-      <div>
-        <h3 data-i18n="form_title">Formulaire de Candidature</h3>
-        <p data-i18n="form_subtitle">Join our mentorship network</p>
-      </div>
-    </div>
-    <form class="apply-form" id="applyForm" novalidate>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="applyName" data-i18n="form_name">Full Name</label>
-          <input type="text" id="applyName" name="fullName" placeholder="Dr. / Prof. ..." required />
-        </div>
-        <div class="form-group">
-          <label for="applyEmail" data-i18n="form_email">Email Address</label>
-          <input type="email" id="applyEmail" name="email" placeholder="your@email.com" required />
-        </div>
-      </div>
-      <div class="form-row">
-        <div class="form-group">
-          <label for="applyPhone" data-i18n="form_phone">Phone Number</label>
-          <input type="tel" id="applyPhone" name="phone" placeholder="+216 ..." />
-        </div>
-        <div class="form-group">
-          <label for="applyDomain" data-i18n="form_domain">Domain / Specialization</label>
-          <select id="applyDomain" name="domain" required>
-            <option value="" disabled selected>Select a domain</option>
-            <option value="finance">Finance & Accounting</option>
-            <option value="economics">Economics</option>
-            <option value="policy">Public Policy</option>
-            <option value="law">Law & Governance</option>
-            <option value="management">Management</option>
-            <option value="other">Other</option>
-          </select>
-        </div>
-      </div>
-      <div class="form-group">
-        <label for="applyMotivation" data-i18n="form_motivation">Short Motivation / Specialty</label>
-        <textarea id="applyMotivation" name="motivation" rows="4" placeholder="Briefly describe your expertise and why you'd like to mentor..." required></textarea>
-      </div>
-      <div class="form-group">
-        <label for="applyCV" data-i18n="form_cv">CV Upload <span class="optional">(optional – PDF/DOC)</span></label>
-        <div class="file-upload-area" id="fileUploadArea">
-          <input type="file" id="applyCV" name="cv" accept=".pdf,.doc,.docx" />
-          <div class="file-upload-ui">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-            <span id="fileLabel">Click or drag to upload</span>
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="./website logo.png" alt="Tunisia Policy Circle" onerror="this.style.display='none'" />
+          </div>
+          <p class="footer-tagline">Informing minds · Connecting leaders · Building futures</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/profile.php?id=100067911227870" class="social-link" aria-label="Facebook"
+              target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
           </div>
         </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title" data-i18n="footer_nav">Navigation</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#media" data-i18n="nav_media">Media & Events</a></li>
+            <li><a href="#mentors" data-i18n="nav_mentors">Mentorship</a></li>
+            <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title" data-i18n="footer_contact">Contact</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <a href="mailto:tunisiapolicycircle@gmail.com">tunisiapolicycircle@gmail.com</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <a href="tel:+21699893451">+216 99 893 451</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Tunis, Tunisia</span>
+            </li>
+          </ul>
+        </div>
       </div>
-      <div class="form-actions">
-        <button type="button" class="btn btn-ghost" id="cancelApply" data-i18n="form_cancel">Cancel</button>
-        <button type="submit" class="btn btn-primary" data-i18n="form_submit">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          Submit Application
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Tunisia Policy Circle. All rights reserved. <span
+            style="opacity: 0.6; margin-left: 12px;">Created by <a href="mailto:jawhar.salhi.m2025@ihec.ucar.tn"
+              style="color: var(--gold); text-decoration: none; font-weight: 600;">Jwhr</a></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════ GALLERY LIGHTBOX ═══════════════════════════════ -->
+  <div class="modal-overlay" id="galleryModal" role="dialog" aria-modal="true" aria-label="Photo gallery">
+    <div class="gallery-modal">
+      <button class="modal-close" id="galleryClose" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="gallery-modal-header">
+        <h3 id="galleryTitle">Event Title</h3>
+        <div class="gallery-modal-actions">
+          <a href="#" id="galleryPdfBtn" class="btn btn-outline btn-sm" target="_blank" style="display:none">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+            </svg>
+            Download PDF
+          </a>
+        </div>
+      </div>
+      <div class="gallery-viewer">
+        <button class="gallery-nav gallery-prev" id="galleryPrev" aria-label="Previous">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <div class="gallery-img-wrap">
+          <img id="galleryImg" src="" alt="Gallery image" />
+        </div>
+        <button class="gallery-nav gallery-next" id="galleryNext" aria-label="Next">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
         </button>
       </div>
-    </form>
+      <div class="gallery-counter">
+        <span id="galleryCounter">1 / 9</span>
+      </div>
+      <div class="gallery-thumbs" id="galleryThumbs"></div>
+    </div>
   </div>
-</div>
 
-<script src="js/main.js"></script>
+  <!-- ═══════════════════════════════ APPLY MODAL ═══════════════════════════════ -->
+  <div class="modal-overlay" id="applyModal" role="dialog" aria-modal="true" aria-label="Application form">
+    <div class="apply-modal">
+      <button class="modal-close" id="applyClose" aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="apply-modal-header">
+        <div class="apply-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="form_title">Formulaire de Candidature</h3>
+          <p data-i18n="form_subtitle">Join our mentorship network</p>
+        </div>
+      </div>
+      <form class="apply-form" id="applyForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="applyName" data-i18n="form_name">Full Name</label>
+            <input type="text" id="applyName" name="fullName" placeholder="Dr. / Prof. ..." required />
+          </div>
+          <div class="form-group">
+            <label for="applyEmail" data-i18n="form_email">Email Address</label>
+            <input type="email" id="applyEmail" name="email" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="applyPhone" data-i18n="form_phone">Phone Number</label>
+            <input type="tel" id="applyPhone" name="phone" placeholder="+216 ..." />
+          </div>
+          <div class="form-group">
+            <label for="applyDomain" data-i18n="form_domain">Domain / Specialization</label>
+            <select id="applyDomain" name="domain" required>
+              <option value="" disabled selected>Select a domain</option>
+              <option value="finance">Finance & Accounting</option>
+              <option value="economics">Economics</option>
+              <option value="policy">Public Policy</option>
+              <option value="law">Law & Governance</option>
+              <option value="management">Management</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="applyMotivation" data-i18n="form_motivation">Short Motivation / Specialty</label>
+          <textarea id="applyMotivation" name="motivation" rows="4"
+            placeholder="Briefly describe your expertise and why you'd like to mentor..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="applyCV" data-i18n="form_cv">CV Upload <span class="optional">(optional – PDF/DOC)</span></label>
+          <div class="file-upload-area" id="fileUploadArea">
+            <input type="file" id="applyCV" name="cv" accept=".pdf,.doc,.docx" />
+            <div class="file-upload-ui">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="17 8 12 3 7 8" />
+                <line x1="12" y1="3" x2="12" y2="15" />
+              </svg>
+              <span id="fileLabel">Click or drag to upload</span>
+            </div>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-ghost" id="cancelApply" data-i18n="form_cancel">Cancel</button>
+          <button type="submit" class="btn btn-primary" data-i18n="form_submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Submit Application
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
 </body>
-</html>
 
+</html>

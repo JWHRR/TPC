@@ -12,19 +12,19 @@ const ALBUMS = [
     year: '2023',
     category: 'conference',
     tags: ['conference', 'launch', 'policy'],
-    cover: '../tcp website/img for media content/a1/cover.JPG',
+    cover: './img for media content/a1/cover.JPG',
     images: [
-      '../tcp website/img for media content/a1/1.JPG',
-      '../tcp website/img for media content/a1/2.JPG',
-      '../tcp website/img for media content/a1/3.JPG',
-      '../tcp website/img for media content/a1/4.JPG',
-      '../tcp website/img for media content/a1/5.JPG',
-      '../tcp website/img for media content/a1/6.JPG',
-      '../tcp website/img for media content/a1/7.JPG',
-      '../tcp website/img for media content/a1/8.jpg',
-      '../tcp website/img for media content/a1/9.jpg',
+      './img for media content/a1/1.JPG',
+      './img for media content/a1/2.JPG',
+      './img for media content/a1/3.JPG',
+      './img for media content/a1/4.JPG',
+      './img for media content/a1/5.JPG',
+      './img for media content/a1/6.JPG',
+      './img for media content/a1/7.JPG',
+      './img for media content/a1/8.jpg',
+      './img for media content/a1/9.jpg',
     ],
-    pdf: '../tcp website/Docs for media content/a1.pdf',
+    pdf: './Docs for media content/a1.pdf',
   },
   {
     id: 'a2',
@@ -34,17 +34,17 @@ const ALBUMS = [
     year: '2023',
     category: 'workshop',
     tags: ['workshop', 'women', 'leadership'],
-    cover: '../tcp website/img for media content/a2/cover.jpg',
+    cover: './img for media content/a2/cover.jpg',
     images: [
-      '../tcp website/img for media content/a2/2.jpg',
-      '../tcp website/img for media content/a2/3.jpg',
-      '../tcp website/img for media content/a2/4.jpg',
-      '../tcp website/img for media content/a2/5.jpg',
-      '../tcp website/img for media content/a2/6.jpg',
-      '../tcp website/img for media content/a2/7.png',
-      '../tcp website/img for media content/a2/8.jpg',
+      './img for media content/a2/2.jpg',
+      './img for media content/a2/3.jpg',
+      './img for media content/a2/4.jpg',
+      './img for media content/a2/5.jpg',
+      './img for media content/a2/6.jpg',
+      './img for media content/a2/7.png',
+      './img for media content/a2/8.jpg',
     ],
-    pdf: '../tcp website/Docs for media content/a2.pdf',
+    pdf: './Docs for media content/a2.pdf',
   },
   {
     id: 'a3',
@@ -54,12 +54,12 @@ const ALBUMS = [
     year: '2023',
     category: 'roundtable',
     tags: ['policy', 'discussion', 'roundtable'],
-    cover: '../tcp website/img for media content/a3/cover.jpg',
+    cover: './img for media content/a3/cover.jpg',
     images: [
-      '../tcp website/img for media content/a3/1.jpg',
-      '../tcp website/img for media content/a3/2.jpg',
+      './img for media content/a3/1.jpg',
+      './img for media content/a3/2.jpg',
     ],
-    pdf: '../tcp website/Docs for media content/a3.pdf',
+    pdf: './Docs for media content/a3.pdf',
   },
   {
     id: 'a4',
@@ -69,8 +69,8 @@ const ALBUMS = [
     year: '2024',
     category: 'community',
     tags: ['community', 'engagement'],
-    cover: '../tcp website/img for media content/a4/cover.jpg',
-    images: ['../tcp website/img for media content/a4/1.jpg'],
+    cover: './img for media content/a4/cover.jpg',
+    images: ['./img for media content/a4/1.jpg'],
     pdf: null,
   },
   {
@@ -81,11 +81,11 @@ const ALBUMS = [
     year: '2024',
     category: 'hackathon',
     tags: ['hackathon', 'innovation', 'youth'],
-    cover: '../tcp website/img for media content/a5/cover.JPG',
+    cover: './img for media content/a5/cover.JPG',
     images: [
-      '../tcp website/img for media content/a5/1.JPG',
-      '../tcp website/img for media content/a5/2.JPG',
-      '../tcp website/img for media content/a5/3.JPG',
+      './img for media content/a5/1.JPG',
+      './img for media content/a5/2.JPG',
+      './img for media content/a5/3.JPG',
     ],
     pdf: null,
   },
@@ -97,13 +97,13 @@ const ALBUMS = [
     year: '2024',
     category: 'conference',
     tags: ['leadership', 'summit', 'development'],
-    cover: '../tcp website/img for media content/a6/cover.jpg',
+    cover: './img for media content/a6/cover.jpg',
     images: [
-      '../tcp website/img for media content/a6/1.jpg',
-      '../tcp website/img for media content/a6/2.jpg',
-      '../tcp website/img for media content/a6/3.jpg',
-      '../tcp website/img for media content/a6/4.jpg',
-      '../tcp website/img for media content/a6/5.jpeg',
+      './img for media content/a6/1.jpg',
+      './img for media content/a6/2.jpg',
+      './img for media content/a6/3.jpg',
+      './img for media content/a6/4.jpg',
+      './img for media content/a6/5.jpeg',
     ],
     pdf: null,
   },
@@ -115,13 +115,13 @@ const ALBUMS = [
     year: '2024',
     category: 'conference',
     tags: ['international', 'forum', 'policy'],
-    cover: '../tcp website/img for media content/a7/cover.jpeg',
+    cover: './img for media content/a7/cover.jpeg',
     images: [
-      '../tcp website/img for media content/a7/1.jpeg',
-      '../tcp website/img for media content/a7/2.jpeg',
-      '../tcp website/img for media content/a7/3.jpeg',
-      '../tcp website/img for media content/a7/4.jpeg',
-      '../tcp website/img for media content/a7/5.jpeg',
+      './img for media content/a7/1.jpeg',
+      './img for media content/a7/2.jpeg',
+      './img for media content/a7/3.jpeg',
+      './img for media content/a7/4.jpeg',
+      './img for media content/a7/5.jpeg',
     ],
     pdf: null,
   },
@@ -136,8 +136,8 @@ const MENTORS = [
     domain: 'finance',
     bio: 'Specialist in sustainable finance, financial risk management, and financial markets. Brings extensive academic and research experience with impactful contributions to policy-oriented financial research.',
     tags: ['Sustainable Finance', 'Risk Management', 'Financial Markets'],
-    photo: '../tcp website/img for mentor section/mentors/mentor1.jpg',
-    photoHover: '../tcp website/img for mentor section/mentors/mentorr1.jpg',
+    photo: './img for mentor section/mentors/mentor1.jpg',
+    photoHover: './img for mentor section/mentors/mentorr1.jpg',
   },
   {
     id: 'm2',
@@ -147,8 +147,8 @@ const MENTORS = [
     domain: 'economics',
     bio: 'Expert in economic growth, productivity analysis, and financial development with strong research contributions in economic performance, policy evaluation, and institutional frameworks.',
     tags: ['Economic Growth', 'Productivity Analysis', 'Policy Evaluation'],
-    photo: '../tcp website/img for mentor section/mentors/mentor2.png',
-    photoHover: '../tcp website/img for mentor section/mentors/mentorr2.png',
+    photo: './img for mentor section/mentors/mentor2.png',
+    photoHover: './img for mentor section/mentors/mentorr2.png',
   },
 ];
 
@@ -284,29 +284,31 @@ function initNav() {
   const navbar = document.getElementById('navbar');
   const hamburger = document.getElementById('hamburger');
   const navLinks = document.getElementById('navLinks');
+  const backdrop = document.getElementById('navBackdrop');
 
   window.addEventListener('scroll', () => {
     navbar.classList.toggle('scrolled', window.scrollY > 40);
   }, { passive: true });
 
+  const closeMenu = () => {
+    hamburger.classList.remove('open');
+    navLinks.classList.remove('open');
+    if (backdrop) backdrop.classList.remove('open');
+    document.body.style.overflow = '';
+  };
+
   hamburger.addEventListener('click', () => {
     const open = hamburger.classList.toggle('open');
     navLinks.classList.toggle('open', open);
+    if (backdrop) backdrop.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
   });
 
   navLinks.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      hamburger.classList.remove('open');
-      navLinks.classList.remove('open');
-    });
+    link.addEventListener('click', closeMenu);
   });
 
-  document.addEventListener('click', (e) => {
-    if (!navbar.contains(e.target)) {
-      hamburger.classList.remove('open');
-      navLinks.classList.remove('open');
-    }
-  });
+  if (backdrop) backdrop.addEventListener('click', closeMenu);
 }
 
 function initScrollSpy() {
