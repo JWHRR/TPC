@@ -617,8 +617,16 @@ function initMentorControls() {
   });
 }
 
+/* ══════════════════════ EMAILJS CONFIG ══════════════════════ */
+// Replace these 3 values with your EmailJS credentials (see setup instructions)
+const EMAILJS_PUBLIC_KEY  = 'YOUR_PUBLIC_KEY';
+const EMAILJS_SERVICE_ID  = 'YOUR_SERVICE_ID';
+const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
+
 /* ══════════════════════ APPLY MODAL ══════════════════════ */
 function initApplyModal() {
+  emailjs.init(EMAILJS_PUBLIC_KEY);
+
   const modal = document.getElementById('applyModal');
   document.getElementById('openApplyBtn').addEventListener('click', () => {
     modal.classList.add('open');
@@ -630,21 +638,46 @@ function initApplyModal() {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modal.classList.contains('open')) closeApply();
   });
-  document.getElementById('applyForm').addEventListener('submit', (e) => {
+
+  document.getElementById('applyForm').addEventListener('submit', async (e) => {
     e.preventDefault();
     const form = e.target;
-    const name = form.fullName.value.trim();
-    const email = form.email.value.trim();
-    const domain = form.domain.value;
+    const name       = form.fullName.value.trim();
+    const email      = form.email.value.trim();
+    const phone      = form.phone.value.trim();
+    const domain     = form.domain.value;
     const motivation = form.motivation.value.trim();
+
     if (!name || !email || !domain || !motivation) {
       showToast('Please fill in all required fields.', true);
       return;
     }
-    closeApply();
-    form.reset();
-    document.getElementById('fileLabel').textContent = 'Click or drag to upload';
-    setTimeout(() => showToast('Application submitted! We will be in touch soon.'), 300);
+
+    const submitBtn = form.querySelector('[type="submit"]');
+    const originalHTML = submitBtn.innerHTML;
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Sending…`;
+
+    try {
+      await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
+        applicant_name:       name,
+        applicant_email:      email,
+        applicant_phone:      phone || 'Not provided',
+        applicant_domain:     domain,
+        applicant_motivation: motivation,
+        reply_to:             email,
+      });
+
+      closeApply();
+      form.reset();
+      document.getElementById('fileLabel').textContent = 'Click or drag to upload';
+      setTimeout(() => showToast('Application submitted! We will be in touch soon.'), 300);
+    } catch (err) {
+      console.error('EmailJS error:', err);
+      showToast('Failed to send. Please email us directly at tunisiapolicycircle@gmail.com', true);
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = originalHTML;
+    }
   });
 }
 
